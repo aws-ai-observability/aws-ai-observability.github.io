@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:05:20.911815+00:00",
+  "generated_at": "2026-12-09T05:31:59.606825+00:00",
   "schema_version": "1.0",
   "solutions": [
     {
@@ -42,7 +42,7 @@
       "name": "Agent Telemetry Toolkit for Strands, Bedrock and AgentCore",
       "slug": "agentic-observability-toolkit",
       "content_type": "solution",
-      "description": "Open-source agentic-observability-aws: reconcile Strands and Bedrock spans to GenAI conventions, redact content, export to CloudWatch Omni or route via Collector",
+      "description": "Open-source agentic-observability-aws: reconcile and redact agent spans, export to CloudWatch, analyse behaviour, and compare chaos-experiment degradation and sampled recovery",
       "workload_type": [
         "ai-ml"
       ],
